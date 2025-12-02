@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+     <!-- البوست مبتظهرش البيانات وبتحافظ عليها بتخفيها  -->
+    <form method="post">
+        <!-- <form method="get" دي بتظهر البيانات فوق ودي تعرض اليوزر للخطر > -->
+   <fieldset>
+    <legend>Some Inputs Recuired </legend>
+        <input type="text"     placeholder="Enter Your Name" required><br><br>
+        <input type="number"   placeholder="Enter Your number" required><br><br>
+        <input type="password" placeholder="Enter Your password" required><br><br>
+        <input type="email"    placeholder="Enter Your email" required><br><br>
+        <input type="tel"      placeholder="Enter Your Phone Num" required><br><br> 
+ 
+   </fieldset>
+        <!-- ******************************* -->
+<br>
+        <label for="txt1">user name</label>
+        <input id="txt1" type="text" value="3boody"><br><br>
+        <label for="pass1">password</label>
+        <input id="pass1" type="password" value="1234"><br>
+<br>
+        <input type="submit" value=" Submit From Here Ya Bro ">
+        <!--  تجنبا لموضوع اني افصلهم ببريك لاين طب ما نعملهم كل واحدة في ديف زي ماهكتب تحت  -->
+
+        <!-- ************************** -->
+ <br><br> <hr>
+        <div>
+            <label for="txt2">user name</label>
+               <input id="txt2" type="text" placeholder="Don't use space optimization" required><br>
+        </div>
+<br>
+        <div>
+            <label for="pass2">password</label>
+               <input id="pass2" type="password" placeholder="Don't use special char" required><br>
+        </div>
+<br>
+        <input type="submit" value="click here for submmition bro">
+<br><br>
+        <fieldset>
+            <legend>Log In Form</legend>
+            <!-- <br> <hr> -->
+        <div>
+            <label for="txt3">user name</label>
+               <input id="txt3" type="text" placeholder="Don't use space optimization" required><br>
+        </div>
+<br>
+        <div>
+            <label for="pass3">password</label>
+               <input id="pass3" type="password" placeholder="Don't use special char" required><br>
+        </div>
+<br>
+        <input type="submit" value="click here for submmition bro">
+
+        </fieldset>
+
+
+<br><br> <hr>
+
+        <div>
+            <label for="txt4">user name</label>
+               <input id="txt4" type="text" placeholder="Don't use space optimization" required name="user"><br>
+               <!-- name ده اللي ببعتهوله هو المكان اللي هيتخزن فيه البيانات عند الباك اند -->
+        </div>
+<br>
+        <div>
+            <label for="pass4">password</label>
+               <input id="pass4" type="password" placeholder="Don't use special char" required name="pass"><br>
+               <!-- name ده اللي ببعتهوله هو المكان اللي هيتخزن فيه البيانات عند الباك اند -->
+        </div>
+<br>
+        <input type="submit" value="click here for submmition bro">
+
+        <br><br><hr> <br><br>
+
+    <label for="color">color</label>
+    <input id="color" type="color">
+    <br> <hr> <br>
+
+    <label for="file">file</label>
+    <input id="file" type="file">
+    <br> <hr> <br>
+
+    <label for="range">range</label>
+    <input id="range" type="range" min="0" max="10" step="2" value="4">
+    <br> <hr> <br>
+<!-- المين ده اقل رقم يبدا منه ال ماكس ده اعلى رقم يوصله الستيب الخطوات اللي هيتحرك بيها الفاليو ده اللي هيكون ثابت يبدأمن عليها في كل مرة بعد ما تعمل ريفريش للصفحة والكلام ده ممكن تستخدمه مع النامبر كذلك  -->
+    
+    <label for="number">number</label>
+    <input id="number" type="number" min="0" max="50" step="2" value="4">
+    <br> <hr> <br>
+
+    <label for="search">search</label>
+    <input id="search" type="search">
+    <br> <hr> <br>
+
+    <label for="url">url</label>
+    <input id="url" type="url">
+    <br> <hr> <br>
+
+    <label for="hidden">hidden</label>
+    <input id="hidden" type="hidden">
+    <br> <hr> <br>
+
+
+    <div>
+        <label for="date">date</label>
+        <input id="date" type="date">
+         <br> <hr> <br>
+    </div>
+
+
+    <div>
+        <label for="month">month</label>
+        <input id="month" type="month">
+         <br> <hr> <br>
+    </div>
+
+
+     <div>
+        <label for="week">week</label>
+        <input id="week" type="week">
+         <br> <hr> <br>
+    </div>
+
+
+
+    <div>
+        <label for="time">time</label>
+        <input id="time" type="time">
+         <br> <hr> <br>
+    </div>
+
+
+
+    <div>
+        <label for="datetime-local">datetime-local</label>
+        <input id="datetime-local" type="datetime-local">
+         <br> <hr> <br>
+    </div>
+
+
+    <h2>What's Your Fav Language ? </h2>
+
+    <!-- لاحظ بقا انك لازم تديهم نفس النيم عشان يكونوا مربوطين ببعض عشان تعرف تختار اختيار واحد فقط منهم لان دي ريديو وليست تشيك بوكس لكي تختار اكثرر من اختيار  -->
+
+    <div>
+        <input id="html" type="radio" value="html"name="lang"    >
+        <label for="html">HTML 5</label>
+    </div>
+
+
+    <div>
+        <input id="Css" type="radio" value="Css"name="lang"    >
+        <label for="Css">CSS</label>
+    </div>
+
+    <div>
+        <input id="Js" type="radio" value="Js" name="lang"     >
+        <label for="Js">JAVA-SCRIPT</label>
+    </div>
+    <br> 
+<input type="submit"> <hr>
+
+    <h2>What's Your Fav Language ? </h2>
+
+    <div>
+        <input id="html" type="checkbox" value="html"name="lang"    >
+        <label for="html">HTML 5</label>
+    </div>
+
+
+    <div>
+        <input checked id="Css" type="checkbox" value="Css"name="lang"    >
+       <!-- checked وظيفتها انها هتعمل علامة على الحاجه دي ديفولت لما تفتح الصفحة بتاعتك وعادي بقا جوه تقدر تغيرها لكن هي ممكن نقول من باب ضرب المثل لليوزر -->
+        <label for="Css">CSS</label>
+    </div>
+
+    <div>
+        <input id="Js" type="checkbox" value="Js" name="lang"     >
+        <label for="Js">JAVA-SCRIPT</label>
+    </div>
+    <br> 
+        <input type="submit"><hr> <br> <br>
+
+    <label for="cnt">What's Your country #1</label>
+    <select name="country" id="cnt" >
+
+    <!-- <select name="country" id="cnt" multiple> multiple with CTRL -->
+        <option value="eg">EGY</option>
+        <option value="mor">MORO</option>
+        <option value="us">USA</option>
+        <option selected value="ks">KSA</option>
+        <!-- selected دي زي تشيكد اللي في التشيك بوكس بمعنى بتختار واحدة ديفولت اول ما تفتح الصفحة  -->
+    </select> <br> <br>
+
+     <!-- ********************************** -->
+
+    <label for="cn">What's Your country #2</label>
+    <select name="country" id="cn">
+    <optgroup label="Section 1">
+        <option value="eg">EGY</option>
+        <option value="mor">MORO</option>
+        <option value="us">USA</option>
+        <option selected value="ks">KSA</option>
+    </optgroup>
+
+
+    <optgroup label="Section 2">
+        <option value="eg">EGY</option>
+        <option value="mor">MORO</option>
+        <option value="us">USA</option>
+        <option selected value="ks">KSA</option>
+    </optgroup>
+
+
+    <optgroup label="Section 3">
+        <option value="eg">EGY</option>
+        <option value="mor">MORO</option>
+        <option value="us">USA</option>
+        <option selected value="ks">KSA</option>
+    </optgroup>
+
+   </select>
+
+   <br>
+
+<br>
+   <input list="Language" name="lang" placeholder="Search On Your Fav Language">
+
+   <datalist id="Language">
+        <option value="C">
+        <option value="C++">
+        <option value="C#">
+        <option value="Python">
+        <option value="JavaScript">
+        <option value="Ruby">
+        
+
+   </datalist>
+
+
+
+    <br>
+   <br> <input type="submit"> <br>
+
+    </form>
+</body>
+</html>
+

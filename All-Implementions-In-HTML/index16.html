@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Last Lesson With Form</title>
+</head>
+<body>
+    <form target="_blank" >
+        <!-- <form novalidate > ده هيخليه يتجاهل كل الشروط والريكوايرد كمان  -->
+        <!-- <input type="text">
+        <br> <br>
+        <textarea cols="25" rows="25"></textarea> -->
+
+        <div>
+            <input minlength="5" 
+            maxlength="10" 
+            required type="text"
+             placeholder="Title"
+              name="Title" 
+              autofocus
+              readonly>
+              <!--  الريد اونلي مش تقدر تكتب هو بس تقدر تعمل كوبي للنص + لو جيت تعمل سابميت بيتبعت عادي بالقيمة الديفولت اللي فيها اللي انت بتبعتها عن طريق الفاليو عكس الديسابول مبيبعتش لان انت مبتكنش عاوز تعدلها او تستخدمها وعادي نستخدمها هي والاريد اونلي مع التيكست اريا -->
+        </div>
+<br>
+        <div>
+            <textarea minlength="10"
+             maxlength="20"
+              name="content"
+               placeholder="content..."
+                rows="3"
+                required
+                disabled
+                >
+            </textarea>
+        </div>
+        <input type="submit">
+
+    </form>
+</body>
+</html>
